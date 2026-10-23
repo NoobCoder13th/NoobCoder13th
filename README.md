@@ -1,4 +1,4 @@
-# Hello, Fella 👋
+# Hello👋
 
 I'm **NoobCoder13th**.
 
