@@ -1,28 +1,30 @@
-# Hello👋
+# Hello 👋
 
-I'm **NoobCoder13th**.
+I'm **Abdulmohsen (NoobCoder13th)**, a Software Engineering graduate from the University of Jeddah, aiming for a **SOC Analyst / Blue Team** career.
 
-I do **app development**, I'm currently exploring **cloud computing**, and my future plans include diving deeper into **IT in general**.
+I come from a development background, which helps me understand how applications and systems work, so I can better spot when something is going wrong. My approach is simple: if something catches my interest, I learn it, build it, and figure out the rest along the way.
 
-My approach is pretty simple: if there's something I want to build or learn, **I go for it**. I don't really care which area it falls under. If something catches my interest, I'll learn it, build it, and figure out the rest along the way.
+## 🛡️ Security Focus
 
-## 🛠️ Tech Stack
+* Completed the **TryHackMe SOC Level 1** path: log analysis in **Splunk** and **ELK**, network traffic analysis in **Wireshark** (DNS/ICMP tunneling, exfiltration), Windows Event Viewer investigations, and phishing analysis (SPF, DKIM, DMARC)
+* Completed an **80-hour in-person cybersecurity program at KAUST Academy**
+* Building a **Wazuh SIEM detection lab** with Sysmon and MITRE ATT&CK-mapped detections *(in progress)*
 
-* **Flutter** for app development
-* **FastAPI** for backend development
-* **PostgreSQL** for databases
-* **Supabase** for backend services and real-time features
+## 🎓 Certifications
 
-My favorite project right now is my **Spotify Clone**, mainly because it brings everything together. It covers both the **frontend and backend**, including authentication, APIs, database management, file storage, music uploads, and playback.
+* CompTIA **Security+**
+* CompTIA **Network+**
+* **AWS Certified Cloud Practitioner**
 
-## 🎯 Currently Exploring
+## 🔧 Tools & Skills
 
-I'm currently working on my **Azure cloud skills**, getting more hands-on with cloud services and learning how different pieces of cloud infrastructure fit together.
+* **Security:** Splunk, ELK, Wireshark, Wazuh, Windows Event Viewer
+* **Networking:** TCP/IP, DHCP, VLANs, DNS configurations
+* **Cloud:** AWS, currently exploring Azure security
+* **Coding:**  Python, Dart, Flutter, FastAPI, PostgreSQL, bash, PowerShell.
 
-## Fun Facts
+## 🚀 Currently Working On
 
-* I have **CompTIA Network+**
-*  I have **CompTIA Security+**
-*  I'm currently learning and practicing **Microsoft Azure**
-*  I completed an **80-hour in-person cybersecurity specialization program at KAUST Academy**
-*  I completed an **MCIT AWS program/course**
+* Wazuh detection lab
+* Microsoft Learn security paths
+* Writing up detections and incident reports from my labs
