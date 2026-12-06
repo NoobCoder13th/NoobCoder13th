@@ -25,6 +25,5 @@ I come from a development background, which helps me understand how applications
 
 ## 🚀 Currently Working On
 
-* Wazuh detection lab
+* Wazuh detection lab - Done
 * Microsoft Learn security paths
-* Writing up detections and incident reports from my labs
